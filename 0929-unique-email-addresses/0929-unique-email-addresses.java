@@ -1,7 +1,7 @@
 class Solution {
     public int numUniqueEmails(String[] emails) {
         Set<String> set = new HashSet();
-        int count=0;
+        int c=0;
         for(String email: emails){
             int atIndex = email.indexOf("@");
             int plusIndex= email.indexOf("+");
@@ -9,8 +9,8 @@ class Solution {
             if(plusIndex>=0) str1 = email.substring(0,plusIndex);
             else str1 = email.substring(0,atIndex);
             str1 = str1.replace(".","") + email.substring(atIndex);
-            if(set.add(str1)) count++;
+            if(set.add(str1)) c++;
         }
-        return count;
+        return c;
     }
 }
