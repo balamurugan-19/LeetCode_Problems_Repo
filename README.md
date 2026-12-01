@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0704-binary-search) |
 | [0766-toeplitz-matrix](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0766-toeplitz-matrix) |
 | [0867-transpose-matrix](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0867-transpose-matrix) |
+| [0929-unique-email-addresses](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0929-unique-email-addresses) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1816-truncate-sentence](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/1816-truncate-sentence) |
 ## Hash Table
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0929-unique-email-addresses](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0929-unique-email-addresses) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -45,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0242-valid-anagram) |
+| [0929-unique-email-addresses](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0929-unique-email-addresses) |
 | [1108-defanging-an-ip-address](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/1108-defanging-an-ip-address) |
 | [1816-truncate-sentence](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/1816-truncate-sentence) |
 ## Two Pointers
