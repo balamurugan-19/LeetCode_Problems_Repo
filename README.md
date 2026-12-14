@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0766-toeplitz-matrix](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0766-toeplitz-matrix) |
 | [0867-transpose-matrix](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0867-transpose-matrix) |
 | [0929-unique-email-addresses](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0929-unique-email-addresses) |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1816-truncate-sentence](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/1816-truncate-sentence) |
 ## Hash Table
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0575-distribute-candies](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0575-distribute-candies) |
 | [0929-unique-email-addresses](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0929-unique-email-addresses) |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0961-n-repeated-element-in-size-2n-array) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -79,4 +81,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0566-reshape-the-matrix](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0867-transpose-matrix) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0961-n-repeated-element-in-size-2n-array) |
 <!---LeetCode Topics End-->
