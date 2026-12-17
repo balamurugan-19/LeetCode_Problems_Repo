@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0242-valid-anagram) |
+| [0796-rotate-string](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0796-rotate-string) |
 | [0929-unique-email-addresses](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0929-unique-email-addresses) |
 | [1108-defanging-an-ip-address](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/1108-defanging-an-ip-address) |
 | [1816-truncate-sentence](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/1816-truncate-sentence) |
@@ -85,4 +86,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0961-n-repeated-element-in-size-2n-array) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
