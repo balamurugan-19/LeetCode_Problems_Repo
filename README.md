@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0162-find-peak-element](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0349-intersection-of-two-arrays) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0162-find-peak-element](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0162-find-peak-element) |
 | [0349-intersection-of-two-arrays](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0704-binary-search) |
 ## Heap (Priority Queue)
