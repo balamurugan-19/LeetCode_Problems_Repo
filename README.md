@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0125-valid-palindrome) |
+| [0202-happy-number](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0349-intersection-of-two-arrays) |
 ## Binary Search
@@ -92,4 +94,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0796-rotate-string) |
+## Math
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0202-happy-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
