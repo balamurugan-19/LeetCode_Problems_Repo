@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1816-truncate-sentence](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/1816-truncate-sentence) |
+| [1920-build-array-from-permutation](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/1920-build-array-from-permutation) |
 ## Hash Table
 |  |
 | ------- |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0566-reshape-the-matrix](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/0867-transpose-matrix) |
+| [1920-build-array-from-permutation](https://github.com/balamurugan-19/LeetCode_Problems_Repo/tree/master/1920-build-array-from-permutation) |
 ## Pigeonhole Principle
 |  |
 | ------- |
